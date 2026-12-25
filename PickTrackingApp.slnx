@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../Setup1/Setup1.vdproj" Type="Installer" />
+  <Project Path="PickTrackingApp.csproj" Id="7bdf3f96-1bd0-4039-98a1-2e4ce518bab0" />
+</Solution>
